@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap { return [
   { url: 'https://www.maxday.ai/ai-tag-remover', lastModified: new Date('2026-10-30') },
   { url: 'https://www.maxday.ai/video-downloader', lastModified: new Date('2026-10-30') },
   { url: 'https://www.maxday.ai/ecommerce-clone', lastModified: new Date('2026-10-30') },
-  { url: 'https://www.maxday.ai/pricing/compare', lastModified: new Date('2026-12-03') },
+  { url: 'https://www.maxday.ai/pricing/compare', lastModified: new Date('2026-12-04') },
   { url: 'https://www.maxday.ai/support', lastModified: new Date('2026-10-21') },
   { url: 'https://www.maxday.ai/api', lastModified: new Date('2026-10-30') },
   { url: 'https://www.maxday.ai/pricing', lastModified: new Date('2026-09-30') },
