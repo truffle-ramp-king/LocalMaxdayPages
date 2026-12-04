@@ -528,3 +528,6 @@ section[id] { scroll-margin-top: 80px; }
   .support-resource { padding: 25px; }
   .support-checklist li { gap: 15px; }
 }
+
+.pricing-comparison-link { display:inline-flex; gap:8px; align-items:center; margin-top:14px; min-height:32px; color:var(--acid); font-size:14px; }
+.pricing-comparison-link:hover { text-decoration:underline; text-underline-offset:4px; }
